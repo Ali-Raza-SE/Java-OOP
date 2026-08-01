@@ -16,7 +16,7 @@ an abstract method: is a method without the body
 
 types
 1. class abstraction -- class with abstract keyword
-2. method abstraction -- method with abstract keyword
+2. interface abstraction -- interfaces with abstract keyword
 
 class abstraction
 1. we cannot create object of abstract class but we can create reference variable
